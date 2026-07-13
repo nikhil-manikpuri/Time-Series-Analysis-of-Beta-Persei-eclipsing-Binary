@@ -1,0 +1,1 @@
+# Time-Series-Analysis-of-Beta-Persei-eclipsing-Binary
