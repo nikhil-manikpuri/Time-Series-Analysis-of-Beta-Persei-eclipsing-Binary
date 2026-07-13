@@ -120,4 +120,4 @@ Nikhil Kumar Manikpuri
 
 M.Sc. Physics (Astronomy & Astrophysics)
 
-Interested in Time-Domain Astronomy and Data Analysis and Gravitational-Wave Astronomy
+Research Interest: Time-Domain Astronomy and Data Analysis and Gravitational-Wave Astronomy
